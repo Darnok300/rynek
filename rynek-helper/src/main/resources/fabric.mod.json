@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "rynekhelper",
+  "version": "${version}",
+  "name": "Rynek Helper",
+  "description": "Nakładka klienta do przeglądania i wyszukiwania w /rynek - czyta dane bezpośrednio z GUI, bez żadnej ingerencji w sieć.",
+  "authors": ["Bartosz"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "pl.bartosz.rynekhelper.RynekHelperClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
